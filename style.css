@@ -1,0 +1,47 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    color: #ffffff;
+    font-family: montserrat;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+    /* perspective: 1000px; */
+
+}
+
+#container{
+    height: 100%;
+    width: 100%;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction:column ;
+    gap: 2vh;
+}
+
+.button{
+    height: 5vh;
+    width: 10vw;
+    background: #3f7261;
+    border-radius: 8cqh;
+   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    /* transform: translate(-50%,-50%); */
+
+}
+
+
+.button h1{
+    justify-content: center;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 3vh;
+}
+
